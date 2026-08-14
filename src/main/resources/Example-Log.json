@@ -1,0 +1,118 @@
+{
+  "response": {
+    "headers": {
+      "x-kong-upstream-latency": "53",
+      "x-kong-request-id": "87dced43d552b145ba5d596cdde40276",
+      "connection": "close",
+      "via": "1.1 kong/3.13.0.1-enterprise-edition, 1.1 kong/3.15.0.3-enterprise-edition",
+      "x-kong-proxy-latency": "1",
+      "ratelimit-remaining": "4",
+      "content-type": "application/json; charset=UTF-8",
+      "server": "kong/3.13.0.1-enterprise-edition",
+      "hostname": "ip-10-0-1-27.us-east-2.compute.internal",
+      "x-ratelimit-remaining-30": "4",
+      "content-length": "125",
+      "date": "Tue, 11 Aug 2026 07:57:23 GMT",
+      "ratelimit-limit": "5",
+      "ratelimit-reset": "7",
+      "x-ratelimit-limit-30": "5"
+    },
+    "size": 492,
+    "status": 200
+  },
+  "upstream_uri": "/flights/KA0287/details",
+  "tries": [
+    {
+      "ip": "3.15.146.222",
+      "port": 443,
+      "balancer_start_ns": 1.7864350433314e+18,
+      "target_id": "unknown",
+      "hostname": "api.kong-air.com",
+      "balancer_latency_ns": 20736,
+      "balancer_start": 1786435043331,
+      "keepalive": true,
+      "balancer_latency": 0
+    }
+  ],
+  "source": "upstream",
+  "route": {
+    "updated_at": 1786427449,
+    "regex_priority": 0,
+    "paths": [
+      "/ws/v1/rest/vuelos"
+    ],
+    "strip_path": true,
+    "priority": 0,
+    "protocols": [
+      "https"
+    ],
+    "ws_id": "17dadd2f-94c5-4ba4-86bb-8d2d4e6e22cd",
+    "preserve_host": false,
+    "name": "route-kong-air",
+    "id": "974f8ecd-2371-4539-bd2f-730eb2168b67",
+    "created_at": 1786427449,
+    "service": {
+      "id": "1ec90bdb-bf43-4b5f-a95e-2d93f2d6981e"
+    },
+    "path_handling": "v0",
+    "request_buffering": true,
+    "response_buffering": true,
+    "https_redirect_status_code": 426
+  },
+  "upstream_status": "200",
+  "workspace": "17dadd2f-94c5-4ba4-86bb-8d2d4e6e22cd",
+  "workspace_name": "default",
+  "service": {
+    "ws_id": "17dadd2f-94c5-4ba4-86bb-8d2d4e6e22cd",
+    "updated_at": 1786428271,
+    "id": "1ec90bdb-bf43-4b5f-a95e-2d93f2d6981e",
+    "path": "/flights",
+    "retries": 2,
+    "port": 443,
+    "write_timeout": 60000,
+    "name": "service-kong-air-",
+    "created_at": 1786427213,
+    "protocol": "https",
+    "read_timeout": 60000,
+    "host": "api.kong-air.com",
+    "enabled": true,
+    "connect_timeout": 60000
+  },
+  "latencies": {
+    "client": 0.568064,
+    "dns": 0.231168,
+    "kong_internal": 82.959330277954,
+    "kong": 1,
+    "socket": 0,
+    "receive": 0,
+    "proxy": 53,
+    "http_client": 0,
+    "third_party": 0.231168,
+    "redis": 0,
+    "request": 54
+  },
+  "client_ip": "186.117.176.230",
+  "started_at": 1786435043330,
+  "request": {
+    "id": "87dced43d552b145ba5d596cdde40276",
+    "tls": {
+      "client_verify": "NONE",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "version": "TLSv1.3"
+    },
+    "size": 217,
+    "method": "GET",
+    "uri": "/ws/v1/rest/vuelos/KA0287/details",
+    "headers": {
+      "host": "74dc67828e.us.serverless.gateways.konggateway.com",
+      "accept-encoding": "gzip, deflate, br",
+      "postman-token": "4a360b12-0013-4a7d-8ece-e98dfa33f961",
+      "x-apikey": "1_duvyXmLyMKy7j06Fpw1vv9OzFU0fLWxe_c6wUNf3Nd4HYLtEsi2sJJKqhpAasppLT_74833266",
+      "accept": "*/*",
+      "cache-control": "no-cache",
+      "user-agent": "PostmanRuntime/7.56.0"
+    },
+    "querystring": {},
+    "url": "https://74dc67828e.us.serverless.gateways.konggateway.com:443/ws/v1/rest/vuelos/KA0287/details"
+  }
+}
