@@ -5,7 +5,11 @@ target/
 
 ### Log files ###
 *.log
+*.log.*
+*.gz
+logs/
 application.log
+service-traces.log
 
 ### IDE files ###
 .idea/
@@ -14,6 +18,8 @@ application.log
 .classpath
 .project
 .settings/
+*.ipr
+*.iws
 
 ### OS files ###
 .DS_Store

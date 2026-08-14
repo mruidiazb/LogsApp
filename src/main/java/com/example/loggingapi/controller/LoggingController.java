@@ -16,6 +16,7 @@ import org.springframework.http.HttpStatus;
 public class LoggingController {
 
     private static final Logger log = LoggerFactory.getLogger(LoggingController.class);
+    private static final Logger traceLog = LoggerFactory.getLogger("ServiceTracesLogger");
 
     @PostMapping("/logs")
     public ResponseEntity<Map<String, Boolean>> receiveKongLogs(@RequestBody(required = false) String logPayload) {
@@ -23,7 +24,7 @@ public class LoggingController {
             String singleLinePayload = (logPayload != null) 
                     ? logPayload.replaceAll("[\\r\\n]+", " ").trim() 
                     : "";
-            log.info("KONG_LOG: {}", singleLinePayload);
+            traceLog.info("KONG_LOG: {}", singleLinePayload);
             return ResponseEntity.ok(Map.of("status", true));
         } catch (Exception e) {
             log.error("Error al escribir log de Kong", e);

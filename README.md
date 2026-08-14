@@ -78,6 +78,11 @@ Para levantar el proyecto en tu entorno local:
 
 ```bash
 mvn spring-boot:run
+or
+
+& "C:\Program Files (x86)\apache-maven-3.9.12\bin\mvn.cmd" spring-boot:run
+
+
 ```
 
 La aplicación se iniciará en el puerto por defecto `8080`.

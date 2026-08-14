@@ -11,9 +11,9 @@
 	</parent>
 
 	<groupId>com.example</groupId>
-	<artifactId>logging-api</artifactId>
+	<artifactId>logs-app</artifactId>
 	<version>1.0.0-SNAPSHOT</version>
-	<name>logging-api</name>
+	<name>logs-app</name>
 	<description>API for receiving Kong HTTP logs</description>
 
 	<properties>
